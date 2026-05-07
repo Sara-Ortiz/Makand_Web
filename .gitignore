@@ -1,0 +1,31 @@
+# Dependencias y Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno (Seguridad)
+.env
+.env.local
+.env.*.local
+
+# Editor (VS Code / IntelliJ)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Otros
+*.swp
+*.swo
